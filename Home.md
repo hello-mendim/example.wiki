@@ -1,1 +1,1 @@
-Welcome to the kgashi wiki!
+Welcome to the Example wiki!
